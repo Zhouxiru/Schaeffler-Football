@@ -14,19 +14,21 @@
       "goal": 0,
       "hotKey": "schaeffler-football-guyeqiang",
       "tag": "",
-      "photo": "guyeqiang"
+      "photo": "guyeqiang",
+      "comment": "跑不死的小强"
     },
     {
       "number": 3,
       "name": "周翼",
       "position": "前锋",
       "birth": "1987-03",
-      "photo": "zhouyi",
       "minutes": "0'",
       "appear": 0,
       "goal": 0,
-      "hotKey": "zhouyi",
-      "tag": ""
+      "hotKey": "schaeffler-football-zhouyi",
+      "tag": "",
+      "photo": "zhouyi",
+      "comment": "鬼魅跑位，星耀之王！"
     },
     {
       "number": 7,
@@ -38,7 +40,8 @@
       "goal": 1,
       "hotKey": "schaeffler-football-wuyang",
       "tag": "领队",
-      "photo": "wuyang"
+      "photo": "wuyang",
+      "comment": "赢球核武7"
     },
     {
       "number": 9,
@@ -50,7 +53,8 @@
       "goal": 13,
       "hotKey": "schaeffler-football-zhouxiru",
       "tag": "",
-      "photo": "zhouxiru"
+      "photo": "zhouxiru",
+      "comment": "进球效率堪比上班打卡"
     },
     {
       "number": 20,
@@ -62,7 +66,8 @@
       "goal": 0,
       "hotKey": "schaeffler-football-chenbo",
       "tag": "队长",
-      "photo": "chenbo"
+      "photo": "chenbo",
+      "comment": "“外星人”罗纳尔多"
     },
     {
       "number": 47,
@@ -74,7 +79,8 @@
       "goal": 5,
       "hotKey": "schaeffler-football-zhuming",
       "tag": "",
-      "photo": "zhuming"
+      "photo": "zhuming",
+      "comment": "利刃出鞘！"
     },
     {
       "number": 58,
@@ -86,7 +92,8 @@
       "goal": 2,
       "hotKey": "schaeffler-football-huxuyang",
       "tag": "",
-      "photo": "huxuyang"
+      "photo": "huxuyang",
+      "comment": "最强新势力"
     },
     {
       "number": 8,
@@ -98,7 +105,8 @@
       "goal": 3,
       "hotKey": "schaeffler-football-yubin",
       "tag": "",
-      "photo": "yubin"
+      "photo": "yubin",
+      "comment": "增肌中的男模"
     },
     {
       "number": 14,
@@ -110,7 +118,8 @@
       "goal": 0,
       "hotKey": "schaeffler-football-panhao",
       "tag": "",
-      "photo": "panhao"
+      "photo": "panhao",
+      "comment": "女球迷最多？"
     },
     {
       "number": 22,
@@ -122,7 +131,8 @@
       "goal": 1,
       "hotKey": "schaeffler-football-zhengxiaobo",
       "tag": "",
-      "photo": "zhengxiaobo"
+      "photo": "zhengxiaobo",
+      "comment": "世！界！波！"
     },
     {
       "number": 23,
@@ -134,7 +144,8 @@
       "goal": 0,
       "hotKey": "schaeffler-football-zhangyuyang",
       "tag": "",
-      "photo": "zhangyuyang"
+      "photo": "zhangyuyang",
+      "comment": "中场提琴手"
     },
     {
       "number": 27,
@@ -146,7 +157,8 @@
       "goal": 5,
       "hotKey": "schaeffler-football-zhouxingze",
       "tag": "",
-      "photo": "zhouxingze"
+      "photo": "zhouxingze",
+      "comment": "Messi！"
     },
     {
       "number": 30,
@@ -158,7 +170,8 @@
       "goal": 0,
       "hotKey": "schaeffler-football-linpei",
       "tag": "",
-      "photo": "linpei"
+      "photo": "linpei",
+      "comment": "五星外援"
     },
     {
       "number": 4,
@@ -170,7 +183,8 @@
       "goal": 0,
       "hotKey": "schaeffler-football-lumin",
       "tag": "",
-      "photo": "lumin"
+      "photo": "lumin",
+      "comment": "球队唯一70后老炮儿"
     },
     {
       "number": 6,
@@ -182,7 +196,8 @@
       "goal": 0,
       "hotKey": "schaeffler-football-lujie",
       "tag": "",
-      "photo": "lujie"
+      "photo": "lujie",
+      "comment": "哈~拉~少~"
     },
     {
       "number": 11,
@@ -194,7 +209,8 @@
       "goal": 0,
       "hotKey": "schaeffler-football-yangyijie",
       "tag": "",
-      "photo": "yangyijie"
+      "photo": "yangyijie",
+      "comment": "82年小伙子"
     },
     {
       "number": 18,
@@ -206,7 +222,8 @@
       "goal": 0,
       "hotKey": "schaeffler-football-chencheng",
       "tag": "",
-      "photo": "chencheng"
+      "photo": "chencheng",
+      "comment": "今天踢球不钓鱼~"
     },
     {
       "number": 21,
@@ -218,7 +235,8 @@
       "goal": 0,
       "hotKey": "schaeffler-football-zhangtao",
       "tag": "",
-      "photo": "zhangtao"
+      "photo": "zhangtao",
+      "comment": "对方进攻只能到此游"
     },
     {
       "number": 28,
@@ -230,7 +248,8 @@
       "goal": 1,
       "hotKey": "schaeffler-football-zhumin",
       "tag": "",
-      "photo": "zhumin"
+      "photo": "zhumin",
+      "comment": "意大利炮！开炮！"
     },
     {
       "number": 32,
@@ -242,7 +261,8 @@
       "goal": 0,
       "hotKey": "schaeffler-football-zhangyifeng",
       "tag": "",
-      "photo": "zhangyifeng"
+      "photo": "zhangyifeng",
+      "comment": "赛后自觉到峰少培训"
     },
     {
       "number": 77,
@@ -254,7 +274,8 @@
       "goal": 0,
       "hotKey": "schaeffler-football-lingchen",
       "tag": "",
-      "photo": "lingchen"
+      "photo": "lingchen",
+      "comment": "用头进的都比你多"
     },
     {
       "number": 1,
@@ -266,7 +287,8 @@
       "goal": 0,
       "hotKey": "schaeffler-football-zhaojia",
       "tag": "",
-      "photo": "zhaojia"
+      "photo": "zhaojia",
+      "comment": "烟雾弹1号-今天赶不上"
     },
     {
       "number": 12,
@@ -278,7 +300,8 @@
       "goal": 0,
       "hotKey": "schaeffler-football-liulili",
       "tag": "",
-      "photo": "liulili"
+      "photo": "liulili",
+      "comment": "烟雾弹2号-今天晚点到"
     },
     {
       "number": 3,
@@ -290,7 +313,8 @@
       "goal": 0,
       "hotKey": "schaeffler-football-chenheng",
       "tag": "",
-      "photo": "chenheng"
+      "photo": "chenheng",
+      "comment": "神秘外援"
     },
     {
       "number": 5,
@@ -302,7 +326,8 @@
       "goal": 0,
       "hotKey": "schaeffler-football-jiangdi",
       "tag": "",
-      "photo": "jiangdi"
+      "photo": "jiangdi",
+      "comment": "后防定海神针"
     },
     {
       "number": 15,
@@ -314,19 +339,21 @@
       "goal": 0,
       "hotKey": "schaeffler-football-wangcheng",
       "tag": "",
-      "photo": "wangcheng"
+      "photo": "wangcheng",
+      "comment": "2026苏超冠军"
     },
     {
       "number": 17,
       "name": "刘清",
       "position": "后卫",
       "birth": "1981-06",
-      "photo": "liuqing",
       "minutes": "0'",
       "appear": 0,
       "goal": 0,
-      "hotKey": "liuqing",
-      "tag": ""
+      "hotKey": "schaeffler-football-liuqing",
+      "tag": "",
+      "photo": "liuqing",
+      "comment": "神一脚鬼一脚，永远看不透实力"
     },
     {
       "number": 19,
@@ -338,7 +365,8 @@
       "goal": 0,
       "hotKey": "schaeffler-football-zhouyining",
       "tag": "",
-      "photo": "zhouyining"
+      "photo": "zhouyining",
+      "comment": "中轴推土机"
     },
     {
       "number": 25,
@@ -350,7 +378,8 @@
       "goal": 0,
       "hotKey": "schaeffler-football-lihaowen",
       "tag": "",
-      "photo": "lihaowen"
+      "photo": "lihaowen",
+      "comment": "谁的腿最粗？"
     },
     {
       "number": 31,
@@ -362,7 +391,8 @@
       "goal": 0,
       "hotKey": "schaeffler-football-zhengzelong",
       "tag": "",
-      "photo": "zhengzelong"
+      "photo": "zhengzelong",
+      "comment": "圆月弯刀"
     },
     {
       "number": 29,
@@ -374,7 +404,8 @@
       "goal": 0,
       "hotKey": "schaeffler-football-gaozhijie",
       "tag": "",
-      "photo": "gaozhijie"
+      "photo": "gaozhijie",
+      "comment": "模板对标哈兰德"
     }
   ],
   "matches": [
