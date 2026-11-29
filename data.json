@@ -1,7 +1,7 @@
 {
   "nextMatch": {
-    "matchTime": "2026-11-28T15:30:00+08:00",
-    "matchTip": "兰德紫藤 VS 舍弗勒｜东区球场"
+    "matchTime": "2026-12-05T15:30:00+08:00",
+    "matchTip": "辣手 VS 舍弗勒｜西区球场"
   },
   "players": [
     {
@@ -9,8 +9,8 @@
       "name": "顾叶强",
       "position": "前锋",
       "birth": "2000-11",
-      "minutes": "63'",
-      "appear": 3,
+      "minutes": "74'",
+      "appear": 4,
       "goal": 0,
       "hotKey": "schaeffler-football-guyeqiang",
       "tag": "",
@@ -45,9 +45,9 @@
       "name": "周希孺",
       "position": "前锋",
       "birth": "1997-03",
-      "minutes": "267'",
-      "appear": 5,
-      "goal": 12,
+      "minutes": "327'",
+      "appear": 6,
+      "goal": 13,
       "hotKey": "schaeffler-football-zhouxiru",
       "tag": "",
       "photo": "zhouxiru"
@@ -69,9 +69,9 @@
       "name": "朱鸣",
       "position": "前锋",
       "birth": "1999-09",
-      "minutes": "130'",
-      "appear": 5,
-      "goal": 3,
+      "minutes": "179'",
+      "appear": 6,
+      "goal": 5,
       "hotKey": "schaeffler-football-zhuming",
       "tag": "",
       "photo": "zhuming"
@@ -81,9 +81,9 @@
       "name": "胡徐旸",
       "position": "前锋",
       "birth": "2005-11",
-      "minutes": "228'",
-      "appear": 5,
-      "goal": 1,
+      "minutes": "288'",
+      "appear": 6,
+      "goal": 2,
       "hotKey": "schaeffler-football-huxuyang",
       "tag": "",
       "photo": "huxuyang"
@@ -93,8 +93,8 @@
       "name": "余彬",
       "position": "中场",
       "birth": "2004-11",
-      "minutes": "114'",
-      "appear": 3,
+      "minutes": "144'",
+      "appear": 4,
       "goal": 3,
       "hotKey": "schaeffler-football-yubin",
       "tag": "",
@@ -117,9 +117,9 @@
       "name": "郑晓波",
       "position": "中场",
       "birth": "1987-06",
-      "minutes": "167'",
-      "appear": 3,
-      "goal": 0,
+      "minutes": "227'",
+      "appear": 4,
+      "goal": 1,
       "hotKey": "schaeffler-football-zhengxiaobo",
       "tag": "",
       "photo": "zhengxiaobo"
@@ -225,8 +225,8 @@
       "name": "朱敏",
       "position": "后卫",
       "birth": "1986-12",
-      "minutes": "280'",
-      "appear": 5,
+      "minutes": "340'",
+      "appear": 6,
       "goal": 1,
       "hotKey": "schaeffler-football-zhumin",
       "tag": "",
@@ -261,8 +261,8 @@
       "name": "赵佳",
       "position": "门将",
       "birth": "1986-09",
-      "minutes": "120'",
-      "appear": 2,
+      "minutes": "180'",
+      "appear": 3,
       "goal": 0,
       "hotKey": "schaeffler-football-zhaojia",
       "tag": "",
@@ -270,7 +270,6 @@
     },
     {
       "number": 12,
-      "name": "刘黎黎",
       "name": "刘黎黎",
       "position": "门将",
       "birth": "1987-12",
@@ -418,7 +417,7 @@
       "date": "11.28 15:30",
       "home": "兰德紫藤",
       "away": "舍弗勒",
-      "score": "待开赛",
+      "score": "0 - 5",
       "place": "东区"
     },
     {
