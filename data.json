@@ -304,19 +304,6 @@
       "comment": "烟雾弹2号-今天晚点到"
     },
     {
-      "number": 3,
-      "name": "陈恒",
-      "position": "后卫",
-      "birth": "2002-01",
-      "minutes": "0'",
-      "appear": 0,
-      "goal": 0,
-      "hotKey": "schaeffler-football-chenheng",
-      "tag": "",
-      "photo": "chenheng",
-      "comment": "神秘外援"
-    },
-    {
       "number": 5,
       "name": "蒋棣",
       "position": "后卫",
@@ -393,19 +380,6 @@
       "tag": "",
       "photo": "zhengzelong",
       "comment": "圆月弯刀"
-    },
-    {
-      "number": 29,
-      "name": "高志杰",
-      "position": "前锋",
-      "birth": "1997-06",
-      "minutes": "0'",
-      "appear": 0,
-      "goal": 0,
-      "hotKey": "schaeffler-football-gaozhijie",
-      "tag": "",
-      "photo": "gaozhijie",
-      "comment": "模板对标哈兰德"
     }
   ],
   "matches": [
