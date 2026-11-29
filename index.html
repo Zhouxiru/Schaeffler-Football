@@ -670,10 +670,10 @@
       margin-bottom:3px;
     }
 
-    /* ========== 新增球员评论样式 ========== */
+    /* ===== 球员评论样式（绿色斜体，上下绿色虚线分隔） ===== */
     .player-comment {
       font-size: 11px;
-      color: var(--green-bright);
+      color: #ff9447;
       font-style: italic;
       line-height: 1.5;
       margin: 4px 2px 8px;
@@ -685,7 +685,7 @@
     }
     .player-card:hover .player-comment {
       opacity: 1;
-      color: #7ff0bd;
+      color: #ffb07a;
     }
 
     .player-birth {
@@ -1247,7 +1247,6 @@ function renderPlayers(list) {
       card.className = "player-card";
       const tagHtml = p.tag ? `<div class="player-tag" data-tag="${p.tag}">${p.tag}</div>` : "";
       const photoBase = p.photo ? `./players/${p.photo}` : "./players/player-default";
-      // 评论处理
       const commentText = p.comment ? `“${p.comment}”` : "";
       card.innerHTML = `
         ${tagHtml}
