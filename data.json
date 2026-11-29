@@ -141,8 +141,8 @@
       "name": "周星泽",
       "position": "中场",
       "birth": "2004-11",
-      "minutes": "237'",
-      "appear": 5,
+      "minutes": "297'",
+      "appear": 6,
       "goal": 5,
       "hotKey": "schaeffler-football-zhouxingze",
       "tag": "",
@@ -189,8 +189,8 @@
       "name": "杨贻杰",
       "position": "后卫",
       "birth": "1982-02",
-      "minutes": "151'",
-      "appear": 5,
+      "minutes": "181'",
+      "appear": 6,
       "goal": 0,
       "hotKey": "schaeffler-football-yangyijie",
       "tag": "",
@@ -426,6 +426,13 @@
       "away": "舍弗勒",
       "score": "待开赛",
       "place": "西区"
+    },
+    {
+      "date": "12.12 15:30",
+      "home": "兰德紫藤",
+      "away": "舍弗勒",
+      "score": "决赛｜待开赛",
+      "place": "东区"
     }
   ]
 }
