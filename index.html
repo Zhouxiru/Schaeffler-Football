@@ -432,6 +432,33 @@
       color: var(--green-bright);
     }
 
+    /* ===== 展开/收起按钮与折叠 ===== */
+    .toggle-btn {
+      background: transparent;
+      border: 1px solid var(--border-green);
+      color: var(--green-bright);
+      font-size: 13px;
+      letter-spacing: 1px;
+      padding: 6px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.25s ease;
+      white-space: nowrap;
+    }
+    .toggle-btn:hover {
+      background: rgba(0,176,80,0.12);
+      border-color: var(--green-primary);
+      color: #fff;
+    }
+    .position-head .toggle-btn {
+      margin-left: auto;
+      font-size: 12px;
+      padding: 4px 10px;
+    }
+    .collapsible-body.collapsed {
+      display: none;
+    }
+
     /* 关于俱乐部 */
     .about-grid {
       display: grid;
@@ -961,9 +988,9 @@
   <section id="about">
     <div class="section-head">
       <h2 class="section-title">关于 <span>俱乐部</span></h2>
-      <a href="#" class="section-link">俱乐部简介 →</a>
+      <button class="toggle-btn" data-target="aboutGrid">收起 ▲</button>
     </div>
-<div class="about-grid">
+<div class="about-grid collapsible-body" id="aboutGrid">
   <div class="about-card">
     <h3>球队理念</h3>
     <p>
@@ -989,9 +1016,9 @@
 <section id="honour">
   <div class="section-head">
     <h2 class="section-title">球队 <span>荣誉</span></h2>
-    <a href="#" class="section-link">全部荣誉 →</a>
+    <button class="toggle-btn" data-target="honourGrid">收起 ▲</button>
   </div>
-  <div class="honour-grid">
+  <div class="honour-grid collapsible-body" id="honourGrid">
     <div class="honour-card">
       <span class="honour-trophy">🏆</span>
       <div class="honour-year">2026</div>
@@ -1247,10 +1274,18 @@ function renderPlayers(list) {
     if(!arr.length) return;
     const h = document.createElement("div");
     h.className = "position-head";
+    const groupBtn = document.createElement("button");
+    groupBtn.className = "toggle-btn";
+    groupBtn.textContent = "收起 ▲";
     h.innerHTML = `<span class="position-name">${pos}</span><span class="position-count">${arr.length}人</span>`;
+    h.appendChild(groupBtn);
     box.appendChild(h);
     const g = document.createElement("div");
-    g.className = "squad-grid";
+    g.className = "squad-grid collapsible-body";
+    groupBtn.onclick = () => {
+      const collapsed = g.classList.toggle("collapsed");
+      groupBtn.textContent = collapsed ? "展开 ▼" : "收起 ▲";
+    };
     arr.forEach(p=>{
       const card = document.createElement("div");
       card.className = "player-card";
@@ -1345,6 +1380,17 @@ function updateCountdown(cfg) {
   timer = setTimeout(()=> updateCountdown(cfg), 1000);
 }
 
+// 静态区块（俱乐部简介、全部荣誉）展开/收起绑定
+function bindStaticToggles() {
+  document.querySelectorAll('.toggle-btn[data-target]').forEach(btn=>{
+    btn.onclick = () => {
+      const body = document.getElementById(btn.dataset.target);
+      const collapsed = body.classList.toggle('collapsed');
+      btn.textContent = collapsed ? "展开 ▼" : "收起 ▲";
+    };
+  });
+}
+
 async function loadData() {
   try {
     console.log("开始加载data.json");
@@ -1358,7 +1404,7 @@ async function loadData() {
     console.error("加载data.json失败",e);
   }
 }
-document.addEventListener("DOMContentLoaded", loadData);
+document.addEventListener("DOMContentLoaded", ()=>{ bindStaticToggles(); loadData(); });
 </script>
 
 
