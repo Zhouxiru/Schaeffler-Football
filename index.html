@@ -342,6 +342,52 @@
       color: #041008;
     }
 
+    /* 球队故事大图（可点击跳转故事页） */
+    .latest-photo-link {
+      display: block;
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border-green);
+      box-shadow: 0 10px 30px rgba(0, 176, 80, 0.12);
+      text-decoration: none;
+      transition: 0.35s;
+    }
+    .latest-photo-link:hover {
+      border-color: var(--green-primary);
+      box-shadow: 0 14px 36px rgba(0, 176, 80, 0.28);
+    }
+    .latest-photo-link img {
+      width: 100%;
+      height: auto;
+      display: block;
+      transition: 0.45s ease;
+      border: none;
+      border-radius: 0;
+      box-shadow: none;
+    }
+    .latest-photo-link:hover img { transform: scale(1.02); }
+    .latest-photo-mask {
+      position: absolute;
+      right: 16px;
+      bottom: 16px;
+      background: rgba(0, 0, 0, 0.62);
+      border: 1px solid var(--border-green);
+      color: var(--green-bright);
+      font-size: 13px;
+      letter-spacing: 1px;
+      padding: 7px 14px;
+      border-radius: 20px;
+      backdrop-filter: blur(6px);
+      transition: 0.3s;
+      pointer-events: none;
+    }
+    .latest-photo-link:hover .latest-photo-mask {
+      background: var(--green-primary);
+      color: #041008;
+      border-color: var(--green-primary);
+    }
+
     .stadium-light {
       position: absolute;
       top: -20%;
@@ -364,8 +410,10 @@
       padding-bottom: 14px;
       margin-bottom: 24px;
       display: flex;
-      justify-content: space-between;
-      align-items: end;
+      justify-content: flex-start;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 0 16px;
     }
 
     .latest-photo .section-title {
@@ -403,11 +451,19 @@
 
     .section-head {
       display: flex;
-      justify-content: space-between;
-      align-items: end;
+      justify-content: flex-start;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 0 16px;
       margin-bottom: 40px;
       border-bottom: 1px solid var(--border-green);
       padding-bottom: 14px;
+    }
+
+    /* 标题统一靠左，右侧控件自动顶到右边 */
+    .section-head > .section-title {
+      margin-right: auto;
+      text-align: left;
     }
 
     .section-title {
@@ -1034,20 +1090,23 @@
         舍弗勒足球俱乐部，于2004年成立，是由舍弗勒太仓基地员工自发组建的企业业余足球队，扎根于太仓这座 “德企之乡”，秉持“高效工作、健康生活”的理念，以足球为纽带，传递团队协作、严谨认真、复盘与持续改进的精神。
       </p>
       <div class="btn-group">
-        <a href="#latest-photo" class="btn btn-primary">近期赛事留念</a>
+        <a href="stories.html" class="btn btn-primary">球队故事</a>
         <a href="#matches" class="btn btn-outline">赛程</a>
       </div>
-    </div>
+      </div>
     <div class="stadium-light"></div>
   </div>
 
-  <!-- 最新合照 -->
+  <!-- 球队故事 -->
   <div id="latest-photo" class="latest-photo">
     <div class="section-head">
-      <h2 class="section-title">近期 <span>赛事留念</span></h2>
-      <span class="photo-note">第八届太仓“中德友谊杯”足球邀请赛-冠军</span>
+      <h2 class="section-title">球队 <span>故事</span></h2>
+      <a href="stories.html" class="section-link">点击查看详情 →</a>
     </div>
-    <img src="team-photo.webp" alt="舍弗勒足球俱乐部｜第八届太仓“中德友谊杯”足球邀请赛冠军合照" />
+    <a class="latest-photo-link" href="stories.html" title="点击查看球队故事详情">
+      <img src="team-photo.webp" alt="舍弗勒足球俱乐部｜球队故事" />
+      <span class="latest-photo-mask">点击查看球队故事详情 →</span>
+    </a>
   </div>
 
   <section id="about">
@@ -1077,41 +1136,9 @@
 </div>
   </section>
 
-  <!-- 球队故事入口 -->
-  <section id="stories">
-    <div class="section-head">
-      <h2 class="section-title">球队 <span>故事</span></h2>
-      <a href="stories.html" class="section-link">全部故事 →</a>
-    </div>
-    <div class="story-grid">
-      <a class="story-card" href="stories.html">
-        <div class="story-card-icon">📖</div>
-        <div class="story-card-body">
-          <h3>从车间到绿茵场</h3>
-          <p>2004 年，一群舍弗勒太仓基地的员工因为足球走到一起，在绿茵场上写下厂队的第一页。</p>
-          <span class="story-more">阅读故事 →</span>
-        </div>
-      </a>
-      <a class="story-card" href="stories.html#derby">
-        <div class="story-card-icon">🏆</div>
-        <div class="story-card-body">
-          <h3>中德友谊杯的冠军之路</h3>
-          <p>从首届参赛到连续登顶，记录我们在太仓中德足球舞台上的拼搏与坚持。</p>
-          <span class="story-more">阅读故事 →</span>
-        </div>
-      </a>
-      <a class="story-card" href="stories.html#daily">
-        <div class="story-card-icon">⚽</div>
-        <div class="story-card-body">
-          <h3>工作之外的团队足球</h3>
-          <p>高效工作，健康生活。训练、传跑、配合，是厂队之间另一条协作纽带。</p>
-          <span class="story-more">阅读故事 →</span>
-        </div>
-      </a>
-    </div>
-  </section>
 
-  <!-- ===== 新增：球队荣誉板块 ===== -->
+
+  <!-- ===== 球队荣誉板块 ===== -->
 <section id="honour">
   <div class="section-head">
     <h2 class="section-title">球队 <span>荣誉</span></h2>
