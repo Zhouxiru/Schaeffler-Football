@@ -39,6 +39,28 @@
     .article-body p { color:var(--text-muted); font-size:15px; line-height:1.9; margin-bottom:18px; }
     .article-body p:first-of-type { color:var(--text-main); }
 
+    /* 正文插图 */
+    .article-figure { margin:26px 0 30px; background:var(--bg-card); border:1px solid var(--border-soft); border-radius:10px; overflow:hidden; }
+    .article-figure img { width:100%; height:auto; display:block; object-fit:cover; }
+    .article-figure.is-empty {
+      min-height:210px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      border:1px dashed rgba(0,176,80,0.4);
+      background:
+        linear-gradient(135deg, rgba(0,176,80,0.10), rgba(0,0,0,0)),
+        repeating-linear-gradient(45deg, rgba(255,255,255,0.03) 0 10px, transparent 10px 20px);
+    }
+    .article-figure.is-empty::before {
+      content: "📷 待插入照片：" attr(data-slot);
+      color: var(--green-bright);
+      font-size: 13px;
+      letter-spacing: 1px;
+      opacity: 0.8;
+    }
+    .article-figure figcaption { padding:12px 16px; font-size:13px; color:var(--green-bright); letter-spacing:1px; border-top:1px solid var(--border-soft); }
+
     .pager { display:flex; justify-content:space-between; gap:14px; margin-top:40px; padding-top:24px; border-top:1px solid var(--border-soft); }
     .pager a { color:var(--green-bright); text-decoration:none; font-size:13px; letter-spacing:1px; }
     .pager a:hover { color:#fff; }
@@ -126,6 +148,13 @@ const STORIES = [
       "太仓市足球协会杯靠的是细节。淘汰赛容错率极低，赛前针对性布置、场上位置间的补位、定位球的攻防，每一处都按“精密制造”的标准去扣，才换来一路过关。",
       "太仓市足球超级联赛则考验厚度。赛程长、对手熟，靠一套阵容很难走完全程。老队员稳住节奏，年轻队员补上速度与冲劲，位置之间互相顶替，才把积分一场场攒到最后。",
       "三座奖杯背后，是车间里的方法在球场上的延续：纪律、配合、复盘与持续改进。冠军会被写进荣誉墙，但更让人记住的，是那个赛季每周末一起出发的默契。"
+    ],
+    photos: [
+      { src: "assets/story/treble-01.webp", caption: "球员大合照", after: 1 },
+      { src: "assets/story/treble-02.webp", caption: "冠军奖杯展示", after: 3 },
+      { src: "assets/story/treble-03.webp", caption: "联赛夺冠合照", after: 5 },
+      { src: "assets/story/treble-04.webp", caption: "三冠王纪念蛋糕", after: 6 },
+      { src: "assets/story/treble-05.webp", caption: "切蛋糕留影", after: 6 }
     ]
   },
   {
@@ -153,8 +182,23 @@ function renderStory() {
   const cover = document.getElementById("storyCover");
   cover.src = story.cover;
   cover.alt = story.title;
-  document.getElementById("storyBody").innerHTML =
-    story.paragraphs.map(p => `<p>${p}</p>`).join("");
+
+  // 正文 + 插图（photos 按 after 字段插在对应段落后；after=0 表示放在开头）
+  const gallery = story.photos || [];
+  let bodyHtml = "";
+  const figureHtml = (ph) => `
+    <figure class="article-figure" data-slot="${ph.src.split('/').pop()}">
+      <img src="${ph.src}" alt="${ph.caption}" loading="lazy"
+           onerror="this.style.display='none';this.parentNode.classList.add('is-empty');">
+      <figcaption>${ph.caption}</figcaption>
+    </figure>`;
+
+  gallery.filter(ph => ph.after === 0).forEach(ph => { bodyHtml += figureHtml(ph); });
+  story.paragraphs.forEach((p, i) => {
+    bodyHtml += `<p>${p}</p>`;
+    gallery.filter(ph => ph.after === i + 1).forEach(ph => { bodyHtml += figureHtml(ph); });
+  });
+  document.getElementById("storyBody").innerHTML = bodyHtml;
 
   const pager = document.getElementById("storyPager");
   const prev = STORIES[(idx - 1 + STORIES.length) % STORIES.length];
