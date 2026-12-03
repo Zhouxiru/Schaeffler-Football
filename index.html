@@ -504,6 +504,62 @@
       line-height: 1.75;
     }
 
+    /* ===== 球队故事入口卡片 ===== */
+    .story-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 22px;
+    }
+    .story-card {
+      display: flex;
+      gap: 16px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      padding: 24px;
+      border-radius: 10px;
+      text-decoration: none;
+      transition: 0.35s;
+      position: relative;
+      overflow: hidden;
+    }
+    .story-card::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 3px;
+      height: 100%;
+      background: var(--green-primary);
+    }
+    .story-card:hover {
+      border-color: var(--border-green);
+      transform: translateY(-4px);
+      box-shadow: 0 10px 24px rgba(0, 176, 80, 0.14);
+    }
+    .story-card-icon {
+      font-size: 30px;
+      flex-shrink: 0;
+      filter: drop-shadow(0 0 10px rgba(0,176,80,0.35));
+    }
+    .story-card-body h3 {
+      color: var(--green-bright);
+      font-size: 16px;
+      margin-bottom: 8px;
+      letter-spacing: 1px;
+    }
+    .story-card-body p {
+      color: var(--text-muted);
+      font-size: 13px;
+      line-height: 1.7;
+      margin-bottom: 10px;
+    }
+    .story-more {
+      color: var(--green-primary);
+      font-size: 13px;
+      letter-spacing: 1px;
+    }
+    .story-card:hover .story-more { color: var(--green-bright); }
+
 /* ===== 球队荣誉板块样式（右侧奖杯居中高亮版，匹配截图布局） ===== */
 .honour-grid {
   display: grid;
@@ -933,6 +989,7 @@
     <nav>
       <ul>
         <li><a href="#about">俱乐部</a></li>
+        <li><a href="stories.html">球队故事</a></li>
         <li><a href="#honour">球队荣誉</a></li>
         <li><a href="#squad">球员阵容</a></li>
         <li><a href="#matches">赛事赛程</a></li>
@@ -1018,6 +1075,40 @@
     </p>
   </div>
 </div>
+  </section>
+
+  <!-- 球队故事入口 -->
+  <section id="stories">
+    <div class="section-head">
+      <h2 class="section-title">球队 <span>故事</span></h2>
+      <a href="stories.html" class="section-link">全部故事 →</a>
+    </div>
+    <div class="story-grid">
+      <a class="story-card" href="stories.html">
+        <div class="story-card-icon">📖</div>
+        <div class="story-card-body">
+          <h3>从车间到绿茵场</h3>
+          <p>2004 年，一群舍弗勒太仓基地的员工因为足球走到一起，在绿茵场上写下厂队的第一页。</p>
+          <span class="story-more">阅读故事 →</span>
+        </div>
+      </a>
+      <a class="story-card" href="stories.html#derby">
+        <div class="story-card-icon">🏆</div>
+        <div class="story-card-body">
+          <h3>中德友谊杯的冠军之路</h3>
+          <p>从首届参赛到连续登顶，记录我们在太仓中德足球舞台上的拼搏与坚持。</p>
+          <span class="story-more">阅读故事 →</span>
+        </div>
+      </a>
+      <a class="story-card" href="stories.html#daily">
+        <div class="story-card-icon">⚽</div>
+        <div class="story-card-body">
+          <h3>工作之外的团队足球</h3>
+          <p>高效工作，健康生活。训练、传跑、配合，是厂队之间另一条协作纽带。</p>
+          <span class="story-more">阅读故事 →</span>
+        </div>
+      </a>
+    </div>
   </section>
 
   <!-- ===== 新增：球队荣誉板块 ===== -->
@@ -1130,6 +1221,7 @@
     </div>
     <div class="footer-links">
       <a href="#about">俱乐部</a>
+      <a href="stories.html">球队故事</a>
       <a href="#honour">球队荣誉</a>
       <a href="#squad">球员</a>
       <a href="#matches">赛程</a>
