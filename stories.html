@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#00B050">
+  <title>球队故事 | 舍弗勒足球俱乐部</title>
+  <link rel="preload" href="bg-stadium.webp" as="image" imagesrcset="bg-stadium.webp" imagesizes="100vw">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+    :root {
+      --green-primary:#00B050; --green-bright:#34D399; --green-dark:#006F34;
+      --green-glow:rgba(0,176,80,0.55); --bg-card:#111714; --border-soft:rgba(255,255,255,0.06);
+      --border-green:rgba(0,176,80,0.35); --text-main:#F2F7F4; --text-muted:#8FA699;
+    }
+    body { color: var(--text-main); position: relative; background: transparent; }
+    .bg-stadium-layer { position: fixed; inset:0; background: url("bg-stadium.webp") center center / cover no-repeat; z-index:-2; }
+    body::before { content:""; position: fixed; inset:0; background: rgba(7,9,8,0.78); z-index:-1; }
+
+    .top-bar { background: rgba(0,0,0,0.6); border-bottom:1px solid var(--border-green); padding:10px 6%; display:flex; justify-content:space-between; align-items:center; font-size:12px; color:var(--text-muted); letter-spacing:1px; }
+    .status-dot { width:8px; height:8px; background:var(--green-primary); border-radius:50%; box-shadow:0 0 10px var(--green-glow); display:inline-block; margin-right:8px; }
+
+    header { padding:18px 6%; display:flex; justify-content:space-between; align-items:center; background:linear-gradient(180deg, rgba(0,111,52,0.12), transparent); border-bottom:1px solid var(--border-soft); position:sticky; top:0; z-index:100; backdrop-filter:blur(10px); }
+    .club-brand { display:flex; align-items:center; gap:14px; }
+    .crest { width:72px; height:72px; display:flex; align-items:center; justify-content:center; }
+    .crest img { width:100%; height:100%; object-fit:contain; background:transparent; filter:drop-shadow(0 4px 10px rgba(0,0,0,0.55)) drop-shadow(0 0 10px rgba(0,176,80,0.35)); }
+    .club-name { font-size:20px; font-weight:700; letter-spacing:2px; }
+    .club-name small { display:block; font-size:11px; color:var(--text-muted); font-weight:400; letter-spacing:3px; margin-top:2px; }
+    nav ul { display:flex; list-style:none; gap:28px; }
+    nav a { color:var(--text-main); text-decoration:none; font-size:14px; letter-spacing:2px; padding:6px 2px; transition:0.3s; }
+    nav a:hover, nav a.active { color:var(--green-bright); }
+
+    .page-hero { padding:60px 6% 30px; border-bottom:1px solid var(--border-green); }
+    .page-hero .tag { display:inline-block; padding:6px 14px; border:1px solid var(--green-primary); color:var(--green-bright); font-size:12px; letter-spacing:3px; margin-bottom:18px; }
+    .page-hero h1 { font-size:clamp(1.8rem,4vw,2.6rem); letter-spacing:2px; margin-bottom:12px; }
+    .page-hero h1 span { color:var(--green-primary); text-shadow:0 0 18px var(--green-glow); }
+    .page-hero p { color:var(--text-muted); font-size:15px; line-height:1.8; max-width:680px; }
+
+    section { padding:48px 6%; }
+    .story-list { display:grid; gap:22px; }
+    .story-card {
+      display:flex; gap:18px; background:var(--bg-card); border:1px solid var(--border-soft);
+      border-radius:10px; padding:26px; text-decoration:none; transition:0.35s; position:relative; overflow:hidden;
+    }
+    .story-card::before { content:""; position:absolute; left:0; top:0; width:3px; height:100%; background:var(--green-primary); }
+    .story-card:hover { border-color:var(--border-green); transform:translateY(-4px); box-shadow:0 10px 24px rgba(0,176,80,0.14); }
+    .story-card-icon { font-size:32px; flex-shrink:0; filter:drop-shadow(0 0 10px rgba(0,176,80,0.35)); }
+    .story-card-body { flex:1; }
+    .story-meta { font-size:12px; color:var(--green-primary); letter-spacing:2px; margin-bottom:8px; }
+    .story-card-body h2 { color:var(--text-main); font-size:18px; margin-bottom:10px; letter-spacing:1px; }
+    .story-card-body p { color:var(--text-muted); font-size:14px; line-height:1.75; margin-bottom:12px; }
+    .story-more { color:var(--green-primary); font-size:13px; letter-spacing:1px; }
+    .story-card:hover .story-more { color:var(--green-bright); }
+
+    footer { padding:32px 6%; border-top:1px solid var(--border-green); background:rgba(0,0,0,0.4); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; }
+    .footer-copy { color:var(--text-muted); font-size:13px; letter-spacing:2px; }
+    .footer-links { display:flex; gap:20px; }
+    .footer-links a { color:var(--text-muted); text-decoration:none; font-size:13px; letter-spacing:2px; }
+    .footer-links a:hover { color:var(--green-bright); }
+
+    @media (max-width:640px) {
+      nav ul { gap:14px; }
+      header { flex-direction:column; gap:14px; }
+      .story-card { flex-direction:column; gap:12px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-stadium-layer"></div>
+
+  <div class="top-bar">
+    <span><span class="status-dot"></span>CLUB STATUS：ACTIVE</span>
+    <span>太仓港国际货运杯 · 2026赛季</span>
+    <span>SCHAEFFLER FOOTBALL CLUB</span>
+  </div>
+
+  <header>
+    <div class="club-brand">
+      <div class="crest"><img src="logo.webp" alt="舍弗勒足球俱乐部队标" /></div>
+      <div class="club-name">舍弗勒足球俱乐部<small>SCHAEFFLER FOOTBALL CLUB</small></div>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">首页</a></li>
+        <li><a href="stories.html" class="active">球队故事</a></li>
+        <li><a href="index.html#honour">球队荣誉</a></li>
+        <li><a href="index.html#squad">球员阵容</a></li>
+        <li><a href="index.html#matches">赛事赛程</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="page-hero">
+    <div class="tag">CLUB STORIES</div>
+    <h1>球队 <span>故事</span></h1>
+    <p>从车间到绿茵场，记录舍弗勒足球俱乐部一路走来的人与事——建队初心、赛场拼搏，以及工作之外那份团队足球的热爱。</p>
+  </div>
+
+  <section>
+    <div class="story-list">
+      <a class="story-card" href="story.html?id=origin">
+        <div class="story-card-icon">📖</div>
+        <div class="story-card-body">
+          <div class="story-meta">2004 · 建队故事</div>
+          <h2>从车间到绿茵场</h2>
+          <p>2004 年，一群舍弗勒太仓基地的员工因为足球走到一起。工程师、工艺与生产岗位的同事们，把车间里的严谨与配合带上了球场，厂队由此写下第一页。</p>
+          <span class="story-more">阅读全文 →</span>
+        </div>
+      </a>
+
+      <a class="story-card" id="derby" href="story.html?id=derby">
+        <div class="story-card-icon">🏆</div>
+        <div class="story-card-body">
+          <div class="story-meta">中德友谊杯 · 冠军之路</div>
+          <h2>中德友谊杯的冠军之路</h2>
+          <p>从首届参赛到连续登顶，在太仓这座“德企之乡”的足球舞台上，我们与兰德紫藤、博世、上汽大众、慕贝尔等队伍同场竞技，一路拼搏、复盘、再出发。</p>
+          <span class="story-more">阅读全文 →</span>
+        </div>
+      </a>
+
+      <a class="story-card" id="daily" href="story.html?id=daily">
+        <div class="story-card-icon">⚽</div>
+        <div class="story-card-body">
+          <div class="story-meta">日常 · 团队足球</div>
+          <h2>工作之外的团队足球</h2>
+          <p>高效工作，健康生活。训练场上的传跑、拦截与终结，延续着车间里的精密协作；足球成为跨部门同事之间另一条看不见的协作纽带。</p>
+          <span class="story-more">阅读全文 →</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-copy">© 2026 舍弗勒足球俱乐部 | SCHAEFFLER FOOTBALL CLUB</div>
+    <div class="footer-links">
+      <a href="index.html">首页</a>
+      <a href="stories.html">球队故事</a>
+      <a href="index.html#honour">球队荣誉</a>
+      <a href="index.html#squad">球员</a>
+      <a href="index.html#matches">赛程</a>
+    </div>
+  </footer>
+</body>
+</html>
